@@ -1,6 +1,6 @@
 cask "magic-context-dashboard" do
-  version "0.21.3"
-  sha256 "32e94075c58f5db8f0a11dc95ea5841fed791361dbb46bfd6bc1d7f4e7ddb021"
+  version "0.21.4"
+  sha256 "0f67fbafd829326bcbca567e5694581f1d1574876c07d4a7173af56323c59408"
 
   url "https://github.com/cortexkit/magic-context/releases/download/dashboard-v#{version}/magic-context-dashboard-darwin-arm64.dmg"
   name "Magic Context Dashboard"
