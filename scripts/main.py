@@ -471,6 +471,19 @@ def update_kelivo() -> None:
     update_util("Casks/kelivo", ver=f"{version},{build}", sha256=sha256)
 
 
+def update_incipit() -> None:
+    release: dict[str, Any] = retry_util(
+        lambda: requests.get(
+            "https://api.github.com/repos/caelyreth/incipit/releases?per_page=1",
+            headers=headers,
+        ).json()
+    )[0]
+    version = release["tag_name"].replace("v", "")
+    url = f"https://github.com/caelyreth/incipit/releases/download/v{version}/incipit-{version}-arm64.dmg"
+    sha256 = retry_util(lambda: github_sha256_util(release, url))
+    update_util("Casks/incipit", ver=version, sha256=sha256)
+
+
 def update_websocket_reflector_x() -> None:
     release: dict[str, Any] = retry_util(
         lambda: requests.get(
@@ -610,6 +623,7 @@ if __name__ == "__main__":
         update_astrbot_desktop,
         update_bakamusic,
         update_kelivo,
+        update_incipit,
         update_websocket_reflector_x,
         # update_memoh,
         update_codex_plus_plus,
