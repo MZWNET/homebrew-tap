@@ -1,9 +1,9 @@
 class StableDiffusionCpp < Formula
   desc "Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,...) inference in pure C/C++"
   homepage "https://github.com/leejet/stable-diffusion.cpp"
-  url "https://github.com/MZWNET/actions/releases/download/sd-master-1158-b3319c0/sd-master-1158-b3319c0-bin-macos-metal-arm64.zip"
-  version "0.0.1158_b3319c0"
-  sha256 "3eed22c485cb733862b2607fe00a5c39a3e26852c078cbd1e170ca0610e13a43"
+  url "https://github.com/MZWNET/actions/releases/download/sd-master-1173-95bb623/sd-master-1173-95bb623-bin-macos-metal-arm64.zip"
+  version "0.0.1173_95bb623"
+  sha256 "4757af6c24c99cc381ccf2e95f6fcdc93066bc3844d818c9e75b242b5a32125e"
   license "MIT"
   head "https://github.com/leejet/stable-diffusion.cpp.git"
 
