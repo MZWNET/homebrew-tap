@@ -1,6 +1,6 @@
 cask "sfm@rc" do
-  version "1.14.7"
-  sha256 "c0e3bf6402186f2d3ee01f435f6740732836000624e180c651d0b0064cd23bdf"
+  version "1.14.8"
+  sha256 "2ac21def674d3cd418a946d8a7fa52f273e172247a8df800e36b82c725a39734"
 
   url "https://github.com/SagerNet/sing-box/releases/download/v#{version}/SFM-#{version}-Apple.pkg"
   name "SFM"
