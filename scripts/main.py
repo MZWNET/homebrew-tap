@@ -603,6 +603,19 @@ def update_yab() -> None:
     )
 
 
+def update_openzip() -> None:
+    release: dict[str, Any] = retry_util(
+        lambda: requests.get(
+            "https://api.github.com/repos/burakgon/openzip-mac/releases/latest",
+            headers=headers,
+        ).json()
+    )
+    version = release["tag_name"].replace("v", "")
+    url = f"https://github.com/burakgon/openzip-mac/releases/download/v{version}/OpenZip.dmg"
+    sha256 = retry_util(lambda: github_sha256_util(release, url))
+    update_util("Casks/openzip", ver=version, sha256=sha256)
+
+
 if __name__ == "__main__":
     tasks = [
         update_stable_diffusion_cpp,
@@ -633,6 +646,7 @@ if __name__ == "__main__":
         update_tyranor_mac,
         update_autocad,
         update_yab,
+        update_openzip,
     ]
     with ThreadPoolExecutor() as executor:
         futures = [executor.submit(task) for task in tasks]
