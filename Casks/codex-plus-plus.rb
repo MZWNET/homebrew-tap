@@ -1,6 +1,6 @@
 cask "codex-plus-plus" do
-  version "2.9.9"
-  sha256 "7fb1f304ec1b137b3591a1aecbd7022fea77570d8b9ca4fcac78ff9a01816668"
+  version "2.9.10"
+  sha256 "bc8b7a65d5ba52e810626b3194f92cf6b7e6ebed26fd96021c2e10f4d513716f"
 
   url "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v#{version}/CodexPlusPlus-#{version}-macos-universal.dmg"
   name "Codex++"

@@ -1,6 +1,6 @@
 cask "astrbot-desktop" do
-  version "4.30.3"
-  sha256 "5c6d00fcc014f22707279bb4b1bb1ddf1ae19d3abd19052454885dd72bb393c0"
+  version "4.30.4"
+  sha256 "83eaef32c640a165ff9edab95200c4928a4dffe93bcfd6f2d20958d0397a7af4"
 
   url "https://github.com/AstrBotDevs/AstrBot-desktop/releases/download/v#{version}/AstrBot_#{version}_macos_arm64.app.tar.gz"
   name "AstrBot Desktop"
