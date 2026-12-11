@@ -1,9 +1,9 @@
 class Cliproxyapiplus < Formula
   desc "CCS-maintained fork of CLIProxyAPIPlus"
   homepage "https://github.com/kaitranntt/CLIProxyAPIPlus"
-  url "https://github.com/kaitranntt/CLIProxyAPIPlus/releases/download/v8.1.11-0/CLIProxyAPIPlus_8.1.11-0_darwin_aarch64_no-plugin.tar.gz"
-  version "8.1.11,0"
-  sha256 "9ae024caedc1cf3b64498fd7cae6b1b116f4ac81ba1b8648ef3ef36684d59bed"
+  url "https://github.com/kaitranntt/CLIProxyAPIPlus/releases/download/v8.1.20-0/CLIProxyAPIPlus_8.1.20-0_darwin_aarch64_no-plugin.tar.gz"
+  version "8.1.20,0"
+  sha256 "99f365aa3ac202ca1fa48347bb159a81dcd27925b06663891cdfb8cad4ee2e32"
   license "MIT"
   head "https://github.com/kaitranntt/CLIProxyAPIPlus.git", branch: "main"
 
