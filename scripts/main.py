@@ -616,6 +616,19 @@ def update_openzip() -> None:
     update_util("Casks/openzip", ver=version, sha256=sha256)
 
 
+def update_unimusic() -> None:
+    release: dict[str, Any] = retry_util(
+        lambda: requests.get(
+            "https://api.github.com/repos/LiteUni/UniMusic/releases/latest",
+            headers=headers,
+        ).json()
+    )
+    version = release["tag_name"].replace("v", "")
+    url = f"https://github.com/LiteUni/UniMusic/releases/download/v{version}/UniMusic-{version}-arm64.dmg"
+    sha256 = retry_util(lambda: github_sha256_util(release, url))
+    update_util("Casks/unimusic", ver=version, sha256=sha256)
+
+
 if __name__ == "__main__":
     tasks = [
         update_stable_diffusion_cpp,
@@ -647,6 +660,7 @@ if __name__ == "__main__":
         update_autocad,
         update_yab,
         update_openzip,
+        update_unimusic,
     ]
     with ThreadPoolExecutor() as executor:
         futures = [executor.submit(task) for task in tasks]
