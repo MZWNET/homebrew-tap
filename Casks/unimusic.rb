@@ -1,6 +1,6 @@
 cask "unimusic" do
-  version "0.1.1"
-  sha256 "b4810c42a1a0af431807870253e1b73e83bc086d166646f47d39f19c84040b70"
+  version "0.1.2"
+  sha256 "985370a5988427e0b4f0c95ea5c551e89e8f49da607aa9421aac3ea7f6ab6af0"
 
   url "https://github.com/LiteUni/UniMusic/releases/download/v#{version}/UniMusic-#{version}-arm64.dmg"
   name "UniMusic"
