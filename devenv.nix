@@ -1,13 +1,8 @@
-{
-  pkgs,
-  config,
-  ...
-}: {
+{pkgs, ...}: {
   languages.ruby = {
     enable = true;
     bundler.enable = true;
     documentation.enable = true;
-    lsp.enable = true;
   };
 
   env.ENVIRONMENT = "ruby";
@@ -24,21 +19,31 @@
       sync.enable = true;
     };
 
-    lsp = {
-      enable = true;
-      package = pkgs.ty;
-    };
+    lsp.package = pkgs.ty;
   };
 
   packages = with pkgs; [
     alejandra
+    ruff
   ];
+
+  files = let
+    mcpServers.devenv = {
+      command = "devenv";
+      args = ["mcp"];
+    };
+  in {
+    ".mcp.json".json = {inherit mcpServers;};
+    ".agents/plugins/devenv/plugin.json".json.name = "devenv";
+    ".agents/plugins/devenv/mcp_config.json".json = {inherit mcpServers;};
+  };
 
   enterTest = ''
     ruby --version
     bundle --version
     python --version
     uv --version
+    ruff --version
     ty --version
     alejandra --version
   '';
