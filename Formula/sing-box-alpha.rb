@@ -1,9 +1,9 @@
 class SingBoxAlpha < Formula
   desc "Universal proxy platform"
   homepage "https://sing-box.sagernet.org"
-  url "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-alpha.18/sing-box-1.15.0-alpha.18-darwin-arm64.tar.gz"
-  version "1.15.0-alpha.18"
-  sha256 "85b344a203c5d720ee1fbf3069285d380ee1bd19c42f4a0cebca0657560eaf8d"
+  url "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.1/sing-box-1.15.0-beta.1-darwin-arm64.tar.gz"
+  version "1.15.0-beta.1"
+  sha256 "da51a01c62ad80b8c738d0c3213a4e44314fda2709279a81f632fa91eaa02e5b"
   license "GPL-3.0-or-later"
   head "https://github.com/SagerNet/sing-box.git", branch: "testing"
 
