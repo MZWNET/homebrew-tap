@@ -1,6 +1,6 @@
 cask "xmcl" do
-  version "0.76.0"
-  sha256 "393dd27a6f9c26bffe799641975e95d986c4548b557d71a0971e6343411ffb1d"
+  version "0.77.0"
+  sha256 "1636a14caf19da571bcc1110ab2b0da5c2e460b396431740b62e4d2351e4dbd1"
 
   url "https://github.com/Voxelum/x-minecraft-launcher/releases/download/v#{version}/xmcl-#{version}-arm64.dmg"
   name "X Minecraft Launcher"
