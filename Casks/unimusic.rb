@@ -1,15 +1,16 @@
 cask "unimusic" do
-  version "0.1.2"
-  sha256 "985370a5988427e0b4f0c95ea5c551e89e8f49da607aa9421aac3ea7f6ab6af0"
+  version "0.2.0"
+  sha256 "9d069b23a308c6526e78ec379916744594e77f27fdcc7dba9524d487feac8459"
 
-  url "https://github.com/LiteUni/UniMusic/releases/download/v#{version}/UniMusic-#{version}-arm64.dmg"
+  url "https://github.com/LiteUni/UniMusic/releases/download/app/v#{version}/UniMusic-#{version}-arm64.dmg"
   name "UniMusic"
   desc "Menu-bar music player with status-bar lyrics and plugin support"
   homepage "https://github.com/LiteUni/UniMusic"
 
   livecheck do
-    url :url
-    strategy :github_latest
+    url :homepage
+    regex(%r{^app/v?(\d+(?:\.\d+)+)$}i)
+    strategy :github_releases
   end
 
   depends_on arch: :arm64
