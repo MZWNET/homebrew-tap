@@ -1,6 +1,6 @@
 cask "yab" do
-  version "0.51.0,202611200740"
-  sha256 "74664de647f8ba975014a9bb50471bdd20faaa504c3fc095a804511a50e95f47"
+  version "0.63.0,202612181321"
+  sha256 "a774a4676758761c9c6ebe28ecc2c66725bc586533630c09928bc831f70cfdb9"
 
   url "https://8hauzhgbhxiipn9a.public.blob.vercel-storage.com/releases/yab-#{version.csv.first}-#{version.csv.second}.zip"
   name "Yab"

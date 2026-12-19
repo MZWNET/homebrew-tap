@@ -1,6 +1,6 @@
 cask "bakamusic" do
-  version "2.0.1"
-  sha256 "23ec6f87a96f60c72f5c0daec5c3a0ea3be241a7cffb7c3801225de9e760fab1"
+  version "2.0.2"
+  sha256 "970ff014cac3a40d017e7d1ce4af867594f00bb85d0490fa858453346845c0fc"
 
   url "https://github.com/Zencok/BakaMusic/releases/download/v#{version}/BakaMusic-#{version}-darwin-arm64.dmg"
   name "BakaMusic"
