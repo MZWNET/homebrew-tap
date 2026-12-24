@@ -1,6 +1,6 @@
 cask "incipit" do
-  version "1.0.0-alpha.22"
-  sha256 "383d96edcec20a0203ff215555c3287aa1072bd0585cc452bc491a060d77ff25"
+  version "1.0.0-alpha.23"
+  sha256 "037309dbc22795d5d4ca8d949a703b37907d695c109d2f7c3c93133535aa429f"
 
   url "https://github.com/caelyreth/incipit/releases/download/v#{version}/incipit-#{version}-arm64.dmg"
   name "Incipit"
