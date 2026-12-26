@@ -1,6 +1,6 @@
 cask "bewlycat" do
-  version "1.8.9"
-  sha256 "d7b7008694657297fdd012d638dcffb4cc7657f89eda0e62689bcbeb5a3fb790"
+  version "1.8.10"
+  sha256 "c3ec65bffd95eabb4c4bfa043b3a868783945be285f1fd30d51757b8d2fd37e3"
 
   url "https://github.com/MZWNET/actions/releases/download/bewlycat-v#{version}/BewlyCat-v#{version}.dmg"
   name "BewlyCat"

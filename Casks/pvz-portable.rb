@@ -1,6 +1,6 @@
 cask "pvz-portable" do
-  version "0.2.7"
-  sha256 "301bf7e13f1d870382ad70943059faa460b4da46561130bf7b39d92c732dc3f5"
+  version "0.3.3"
+  sha256 "2c7283c6992b64afbc1e52597cd2d71bcf5bdebf70f86d627a05e92467eb2a09"
 
   url "https://github.com/MZWNET/pvz_mac_app/releases/download/v#{version}/PvZ-Portable-#{version}-arm64.dmg"
   name "PvZ Portable"
