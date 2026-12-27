@@ -7,6 +7,8 @@ cask "codex-plus-plus" do
   desc "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable"
   homepage "https://github.com/BigPizzaV3/CodexPlusPlus/"
 
+  depends_on :macos
+
   app "Codex++.app"
   app "Codex++ 管理工具.app"
 

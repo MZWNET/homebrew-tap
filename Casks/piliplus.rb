@@ -1,11 +1,13 @@
 cask "piliplus" do
-  version "2.2.1,5655"
-  sha256 "6c749add4d20a6b048a376faadaecca1a976beedc03fff8a1207cf98fea949a4"
+  version "2.2.2,5717,2.2.2-pre"
+  sha256 "da656ec76c2841f8f677c1414e8d8ba8f19e7ecc345dd24c294dfed1792aa020"
 
-  url "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/#{version.csv.first}/PiliPlus_macos_#{version.csv.first.major_minor_patch}%2B#{version.csv.second}.dmg"
+  url "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/#{version.csv.third}/PiliPlus_macos_#{version.csv.first}%2B#{version.csv.second}.dmg"
   name "PiliPlus"
   desc "Third-party BiliBili client developed with Flutter"
   homepage "https://github.com/bggRGjQaUbCoE/PiliPlus"
+
+  depends_on :macos
 
   app "PiliPlus.app"
 

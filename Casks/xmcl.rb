@@ -12,6 +12,8 @@ cask "xmcl" do
     strategy :header_match
   end
 
+  depends_on :macos
+
   app "XMCL.app"
 
   postflight_steps do

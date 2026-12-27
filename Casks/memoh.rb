@@ -7,5 +7,7 @@ cask "memoh" do
   desc "Self hosted, always-on AI agent platform run in containers"
   homepage "https://memoh.ai/"
 
+  depends_on :macos
+
   app "Memoh.app"
 end

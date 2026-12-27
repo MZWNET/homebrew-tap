@@ -7,5 +7,7 @@ cask "bifrost" do
   desc "This is yet another firmware downloader for Samsung devices, but it has some special features"
   homepage "https://github.com/zacharee/SamloaderKotlin"
 
+  depends_on :macos
+
   app "Bifrost.app"
 end

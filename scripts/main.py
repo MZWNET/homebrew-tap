@@ -409,23 +409,35 @@ def update_xmcl() -> None:
 
 
 def update_piliplus() -> None:
-    release: dict[str, Any] = retry_util(
-        lambda: requests.get(
-            "https://api.github.com/repos/bggRGjQaUbCoE/PiliPlus/releases/latest"
-        ).json()
-    )
+    def fetch_release() -> dict[str, Any]:
+        response = requests.get(
+            "https://api.github.com/repos/bggRGjQaUbCoE/PiliPlus/releases/latest",
+            headers=headers,
+            timeout=(5, 30),
+        )
+        response.raise_for_status()
+        return response.json()
+
+    release: dict[str, Any] = retry_util(fetch_release)
     tag: str = release["tag_name"]
-    build: str = ""
+    if re.fullmatch(r"[0-9A-Za-z._+-]+", tag) is None:
+        raise ValueError(f"Unexpected release tag for PiliPlus: {tag}")
+    asset_match: re.Match[str] | None = None
     for asset in release["assets"]:
-        if asset["name"].endswith(".dmg") and "macos" in asset["name"]:
-            build = asset["name"].split("+")[-1].replace(".dmg", "")
+        asset_match = re.fullmatch(
+            r"PiliPlus_macos_(?P<version>\d+(?:\.\d+)+)\+(?P<build>\d+)\.dmg",
+            asset["name"],
+        )
+        if asset_match is not None:
             break
-    if build == "":
+    if asset_match is None:
         raise ValueError("Failed to find the correct asset for PiliPlus.")
-    # Hotfix tags like 2.1.3.1 still name the asset 2.1.3+<build>.
-    url = f"https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/{tag}/PiliPlus_macos_{'.'.join(tag.split('.')[:3])}%2B{build}.dmg"
+    version = asset_match.group("version")
+    build = asset_match.group("build")
+    url = f"https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/{tag}/PiliPlus_macos_{version}%2B{build}.dmg"
     sha256 = retry_util(lambda: github_sha256_util(release, url))
-    update_util("Casks/piliplus", ver=f"{tag},{build}", sha256=sha256)
+    # Keep pure app version and build ahead of raw tag so arbitrary tag suffixes preserve version order
+    update_util("Casks/piliplus", ver=f"{version},{build},{tag}", sha256=sha256)
 
 
 def update_astrbot_desktop() -> None:

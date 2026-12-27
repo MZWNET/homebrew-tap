@@ -7,5 +7,7 @@ cask "kelivo" do
   desc "A Flutter LLM Chat Client. Support Mobile & Desktop."
   homepage "https://kelivo.psycheas.top/"
 
+  depends_on :macos
+
   app "kelivo.app"
 end

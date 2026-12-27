@@ -7,6 +7,8 @@ cask "bewlycat" do
   desc "——基于BewlyBewly开发的Bilibili拓展"
   homepage "https://github.com/keleus/BewlyCat"
 
+  depends_on :macos
+
   app "BewlyCat.app"
 
   postflight_steps do

@@ -7,6 +7,8 @@ cask "websocket-reflector-x" do
   desc "Controlled TCP-over-WebSocket forwarding tunnel"
   homepage "https://github.com/XDSEC/WebSocketReflectorX/"
 
+  depends_on :macos
+
   app "WebSocketReflectorX.app"
 
   postflight_steps do

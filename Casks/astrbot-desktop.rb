@@ -7,6 +7,8 @@ cask "astrbot-desktop" do
   desc "Desktop edition of AstrBot, designed for fast local installation and convenient access to ChatUI and plugins"
   homepage "https://github.com/AstrBotDevs/AstrBot-desktop"
 
+  depends_on :macos
+
   app "AstrBot.app"
 
   postflight_steps do
