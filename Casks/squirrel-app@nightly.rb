@@ -1,6 +1,6 @@
 cask "squirrel-app@nightly" do
-  version "1.1.2,20261222140404"
-  sha256 "07c003094a4d9b10c147793703e04f3e7860fccd88e96f9dd499b9d469dde1c1"
+  version "1.1.2,20261227182018"
+  sha256 "6d2b2104ad4a2fd0bf033fb782f8d1070dfac3243599b95714ff77410380eaf4"
 
   url "https://github.com/rime/squirrel/releases/download/latest/Squirrel-#{version.csv.first}.pkg"
   name "Squirrel"
