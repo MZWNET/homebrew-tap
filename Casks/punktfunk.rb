@@ -1,6 +1,6 @@
 cask "punktfunk" do
-  version "0.49.0"
-  sha256 "c1107770af365ab88f311e869befabe4c5c54d6fc3224112f36cb297abf29e18"
+  version "1.0.0"
+  sha256 "120cf324676b937496bad9ebda8b42377386c113fe6e64087343c173756ee3bf"
 
   url "https://git.unom.io/unom/punktfunk/releases/download/v#{version}/Punktfunk-#{version}.dmg"
   name "Punktfunk"

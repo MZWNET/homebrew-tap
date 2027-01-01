@@ -1,6 +1,6 @@
 cask "punktfunk-host" do
-  version "0.49.0"
-  sha256 "bde6c1ddeee4874e9af2555ca1fdd6c44c474df38ffaf0ffb1a848a1c4c0386b"
+  version "1.0.0"
+  sha256 "2579db5aaef5a33fc49b8d63a2dfdff65771d3ca2e83dcc5bc3908634ed76054"
 
   url "https://git.unom.io/unom/punktfunk/releases/download/v#{version}/Punktfunk-Host-#{version}.dmg"
   name "Punktfunk Host"
